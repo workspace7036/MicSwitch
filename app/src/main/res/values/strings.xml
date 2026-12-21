@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicSwitch</string>
+    <string name="app_title">MicSwitch</string>
+    <string name="app_subtitle">Переключатель микрофона без root</string>
+    <string name="status_on">Включено</string>
+    <string name="status_off">Выключено</string>
+    <string name="status_off_sub">Выберите микрофон и нажмите «Включить»</string>
+    <string name="status_waiting_sub">Ожидание записи</string>
+    <string name="section_source">МИКРОФОН-ИСТОЧНИК</string>
+    <string name="refresh">Обновить</string>
+    <string name="btn_enable">Включить</string>
+    <string name="btn_disable">Выключить</string>
+    <string name="level_title">Уровень сигнала (проверка)</string>
+    <string name="level_hint">Уровень показывается только во время 5-секундной проверки. В фоне приложение ничего не записывает и в память не сохраняет.</string>
+    <string name="routed_none">Поток проверки: ещё не запускался</string>
+    <string name="routed_fmt">Поток проверки идёт на: %1$s</string>
+    <string name="test_start">Проверить микрофон (5 с)</string>
+    <string name="test_stop">Остановить проверку</string>
+    <string name="how_hint">Как пользоваться: подключите переходник с наушниками, выберите «Микрофон телефона» и нажмите «Включить». Пока переключатель включён, приложение ждёт, когда другое приложение начнёт запись (диктофон, звонок, голосовой чат), и на это время удерживает выбранный микрофон. Подробности и честные ограничения — в журнале и в README.</string>
+    <string name="log_title">Журнал</string>
+    <string name="clear_log">Очистить</string>
+    <string name="no_devices">Микрофоны не найдены</string>
+    <string name="no_devices_desc">Подключите гарнитуру или нажмите «Обновить»</string>
+    <string name="notif_title">MicSwitch</string>
+    <string name="notif_action_stop">Выключить</string>
+</resources>
